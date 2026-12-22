@@ -1,10 +1,27 @@
-# Awesome Enterprise Content Management (ECM)
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Enterprise Content Management (ECM) Banner" width="100%"/>
+</p>
 
-A curated list of top Enterprise Content Management (ECM) platforms—comparing **SaaS/Hosted Platforms** (with specific starting prices, free tier/trial limits, and company size) and **Open-Source** alternatives.
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Content-Management-ECM/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Content-Management-ECM?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub folloeers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🗂️ Awesome Enterprise Content Management (ECM)
+
+A curated, SEO-friendly guide to the top **Enterprise Content Management (ECM)**, **Document Management Systems (DMS)**, and **Content Services Platforms**—comparing **SaaS/Hosted Platforms** (with transparent starting prices, free tier/trial limits, and company size) alongside **Open-Source** alternatives ranked by GitHub stars.
 
 ---
 
-## SaaS / Hosted Platforms
+## 📊 Sector Overview & Market Dynamics
+
+The global **Enterprise Content Management (ECM)** and Intelligent Information Management market is estimated at **$44.29 billion to $59.52 billion in 2026** (up from ~$39.7B–$53.5B in 2025), growing at a **9.2%–16.4% CAGR** driven by cloud migration and AI-powered document processing. The sector is **moderately concentrated**: established enterprise leaders (Microsoft, OpenText, Hyland, Box) hold significant market share due to high compliance and integration barriers, while cloud-native and open-source challengers compete actively across specialized verticals.
+
+---
+
+## ☁️ SaaS / Hosted Platforms
 
 *Sorted by Company Size (Revenue / Valuation) descending.*
 
@@ -23,16 +40,25 @@ A curated list of top Enterprise Content Management (ECM) platforms—comparing 
 
 ---
 
-## Open-Source
+## 🔓 Open-Source ECM & Document Management
+
+*Sorted by GitHub Stars descending.*
 
 | Platform | License | Description |
 | :--- | :--- | :--- |
-| **[Alfresco Community Edition](https://www.alfresco.com/)** | GNU LGPL | Full-featured open-source ECM for document management, collaboration, and search services. |
-| **[Nextcloud](https://nextcloud.com/)** | AGPLv3 | Self-hosted content collaboration platform with file sync, sharing, office editing, and workflow apps. |
-| **[Nuxeo](https://www.nuxeo.com/)** | Apache 2.0 | Extensible, cloud-native content services platform built for high-volume digital asset and document management. |
-| **[Mayan EDMS](https://www.mayan-edms.com/)** | GPLv2 | Django-based Electronic Document Management System with OCR, tagging, workflows, and role-based access control. |
-| **[Paperless-ngx](https://docs.paperless-ngx.com/)** | GPLv3 | Community-supported document management system that transforms physical documents into a searchable online archive. |
-| **[OpenKM](https://www.openkm.com/)** | GPLv2 (Community) | Java-based document management system featuring version control, metadata, and workflow automation. |
-| **[LogicalDOC](https://www.logicaldoc.com/)** | LGPLv3 (Community) | Web-based document management system with full-text indexing, versioning, and multi-language support. |
-| **[SeedDMS](https://www.seeddms.org/)** | GPLv2 | Lightweight, PHP-based document management system with folder hierarchies, workflows, and notifications. |
-| **[Pimcore](https://pimcore.com/)** | GPLv3 (Community) | Open-source digital experience platform combining DAM, PIM, MDM, and CMS capabilities. |
+| **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers) | GPLv3 | Community-supported document management system that transforms physical documents into a searchable online archive with OCR. |
+| **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers) | AGPLv3 | Self-hosted content collaboration platform with file sync, sharing, office editing, and workflow apps. |
+| **[ownCloud](https://github.com/owncloud/core)** [![GitHub stars](https://img.shields.io/github/stars/owncloud/core?style=social&color=white)](https://github.com/owncloud/core/stargazers) | AGPLv3 | Open-source file sync, share, and enterprise content collaboration server. |
+| **[Pimcore](https://github.com/pimcore/pimcore)** [![GitHub stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers) | GPLv3 | Open-source digital experience platform combining DAM, PIM, MDM, and CMS capabilities. |
+| **[Teedy (Sismics Docs)](https://github.com/sismics/docs)** [![GitHub stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers) | GPLv2 | Lightweight, open-source document management system with full-text search, OCR, and audit trails. |
+| **[Docspell](https://github.com/eikek/docspell)** [![GitHub stars](https://img.shields.io/github/stars/eikek/docspell?style=social&color=white)](https://github.com/eikek/docspell/stargazers) | GPLv3 | Personal and small-team document organizer with automated tagging, OCR, and full-text indexing. |
+| **[OpenKM](https://github.com/openkm/document-management-system)** [![GitHub stars](https://img.shields.io/github/stars/openkm/document-management-system?style=social&color=white)](https://github.com/openkm/document-management-system/stargazers) | GPLv2 | Java-based document management system featuring version control, metadata, and workflow automation. |
+| **[Nuxeo](https://github.com/nuxeo/nuxeo)** [![GitHub stars](https://img.shields.io/github/stars/nuxeo/nuxeo?style=social&color=white)](https://github.com/nuxeo/nuxeo/stargazers) | Apache 2.0 | Extensible, cloud-native content services platform built for high-volume digital asset and document management. |
+| **[Plone](https://github.com/plone/Plone)** [![GitHub stars](https://img.shields.io/github/stars/plone/Plone?style=social&color=white)](https://github.com/plone/Plone/stargazers) | GPLv2 | Enterprise-grade open-source CMS and content management platform built on Python and Zope. |
+| **[Alfresco Community Edition](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers) | GNU LGPL | Full-featured open-source ECM for document management, collaboration, and search services. |
+| **[LogicalDOC](https://github.com/logicaldoc/logicaldoc)** [![GitHub stars](https://img.shields.io/github/stars/logicaldoc/logicaldoc?style=social&color=white)](https://github.com/logicaldoc/logicaldoc/stargazers) | LGPLv3 | Web-based document management system with full-text indexing, versioning, and multi-language support. |
+
+---
+
+## ⭐ Star History
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Content-Management-ECM&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Content-Management-ECM&type=date&legend=top-left)
