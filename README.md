@@ -62,3 +62,11 @@ The global **Enterprise Content Management (ECM)** and Intelligent Information M
 
 ## ⭐ Star History
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Content-Management-ECM&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Content-Management-ECM&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for visiting and exploring this repository! If you found this list helpful, please consider giving it a ⭐ **star**, **forking** it, or **sharing** it with others in the community.
+
+☕ You can also support my work by buying me a coffee via the **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**.
