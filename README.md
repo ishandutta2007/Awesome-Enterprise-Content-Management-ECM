@@ -5,13 +5,13 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Content-Management-ECM/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Content-Management-ECM?style=flat-square" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Content-Management-ECM/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Content-Management-ECM?style=flat-square" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub folloeers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
 
 # 🗂️ Awesome Enterprise Content Management (ECM)
 
-A curated, SEO-friendly guide to the top **Enterprise Content Management (ECM)**, **Document Management Systems (DMS)**, and **Content Services Platforms**—comparing **SaaS/Hosted Platforms** (with transparent starting prices, free tier/trial limits, and company size) alongside **Open-Source** alternatives ranked by GitHub stars.
+A curated, SEO-friendly guide to the top **Enterprise Content Management (ECM)**, **Document Management Systems (DMS)**, and **Content Services Platforms**—comparing **SaaS/Hosted Platforms** (with transparent starting prices, free tier/trial limits, and company size) alongside **Open-Source** alternatives ranked by GitHub_Stars.
 
 ---
 
@@ -42,21 +42,21 @@ The global **Enterprise Content Management (ECM)** and Intelligent Information M
 
 ## 🔓 Open-Source ECM & Document Management
 
-*Sorted by GitHub Stars descending.*
+*Sorted by GitHub_Stars descending.*
 
 | Platform | License | Description |
 | :--- | :--- | :--- |
-| **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers) | GPLv3 | Community-supported document management system that transforms physical documents into a searchable online archive with OCR. |
-| **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers) | AGPLv3 | Self-hosted content collaboration platform with file sync, sharing, office editing, and workflow apps. |
-| **[ownCloud](https://github.com/owncloud/core)** [![GitHub stars](https://img.shields.io/github/stars/owncloud/core?style=social&color=white)](https://github.com/owncloud/core/stargazers) | AGPLv3 | Open-source file sync, share, and enterprise content collaboration server. |
-| **[Pimcore](https://github.com/pimcore/pimcore)** [![GitHub stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers) | GPLv3 | Open-source digital experience platform combining DAM, PIM, MDM, and CMS capabilities. |
-| **[Teedy (Sismics Docs)](https://github.com/sismics/docs)** [![GitHub stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers) | GPLv2 | Lightweight, open-source document management system with full-text search, OCR, and audit trails. |
-| **[Docspell](https://github.com/eikek/docspell)** [![GitHub stars](https://img.shields.io/github/stars/eikek/docspell?style=social&color=white)](https://github.com/eikek/docspell/stargazers) | GPLv3 | Personal and small-team document organizer with automated tagging, OCR, and full-text indexing. |
-| **[OpenKM](https://github.com/openkm/document-management-system)** [![GitHub stars](https://img.shields.io/github/stars/openkm/document-management-system?style=social&color=white)](https://github.com/openkm/document-management-system/stargazers) | GPLv2 | Java-based document management system featuring version control, metadata, and workflow automation. |
-| **[Nuxeo](https://github.com/nuxeo/nuxeo)** [![GitHub stars](https://img.shields.io/github/stars/nuxeo/nuxeo?style=social&color=white)](https://github.com/nuxeo/nuxeo/stargazers) | Apache 2.0 | Extensible, cloud-native content services platform built for high-volume digital asset and document management. |
-| **[Plone](https://github.com/plone/Plone)** [![GitHub stars](https://img.shields.io/github/stars/plone/Plone?style=social&color=white)](https://github.com/plone/Plone/stargazers) | GPLv2 | Enterprise-grade open-source CMS and content management platform built on Python and Zope. |
-| **[Alfresco Community Edition](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers) | GNU LGPL | Full-featured open-source ECM for document management, collaboration, and search services. |
-| **[LogicalDOC](https://github.com/logicaldoc/logicaldoc)** [![GitHub stars](https://img.shields.io/github/stars/logicaldoc/logicaldoc?style=social&color=white)](https://github.com/logicaldoc/logicaldoc/stargazers) | LGPLv3 | Web-based document management system with full-text indexing, versioning, and multi-language support. |
+| **[Paperless-ngx](https://github.com/paperless-ngx/paperless-ngx)** [![GitHub_Stars](https://img.shields.io/github/stars/paperless-ngx/paperless-ngx?style=social&color=white)](https://github.com/paperless-ngx/paperless-ngx/stargazers) | GPLv3 | Community-supported document management system that transforms physical documents into a searchable online archive with OCR. |
+| **[Nextcloud](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers) | AGPLv3 | Self-hosted content collaboration platform with file sync, sharing, office editing, and workflow apps. |
+| **[ownCloud](https://github.com/owncloud/core)** [![GitHub_Stars](https://img.shields.io/github/stars/owncloud/core?style=social&color=white)](https://github.com/owncloud/core/stargazers) | AGPLv3 | Open-source file sync, share, and enterprise content collaboration server. |
+| **[Pimcore](https://github.com/pimcore/pimcore)** [![GitHub_Stars](https://img.shields.io/github/stars/pimcore/pimcore?style=social&color=white)](https://github.com/pimcore/pimcore/stargazers) | GPLv3 | Open-source digital experience platform combining DAM, PIM, MDM, and CMS capabilities. |
+| **[Teedy (Sismics Docs)](https://github.com/sismics/docs)** [![GitHub_Stars](https://img.shields.io/github/stars/sismics/docs?style=social&color=white)](https://github.com/sismics/docs/stargazers) | GPLv2 | Lightweight, open-source document management system with full-text search, OCR, and audit trails. |
+| **[Docspell](https://github.com/eikek/docspell)** [![GitHub_Stars](https://img.shields.io/github/stars/eikek/docspell?style=social&color=white)](https://github.com/eikek/docspell/stargazers) | GPLv3 | Personal and small-team document organizer with automated tagging, OCR, and full-text indexing. |
+| **[OpenKM](https://github.com/openkm/document-management-system)** [![GitHub_Stars](https://img.shields.io/github/stars/openkm/document-management-system?style=social&color=white)](https://github.com/openkm/document-management-system/stargazers) | GPLv2 | Java-based document management system featuring version control, metadata, and workflow automation. |
+| **[Nuxeo](https://github.com/nuxeo/nuxeo)** [![GitHub_Stars](https://img.shields.io/github/stars/nuxeo/nuxeo?style=social&color=white)](https://github.com/nuxeo/nuxeo/stargazers) | Apache 2.0 | Extensible, cloud-native content services platform built for high-volume digital asset and document management. |
+| **[Plone](https://github.com/plone/Plone)** [![GitHub_Stars](https://img.shields.io/github/stars/plone/Plone?style=social&color=white)](https://github.com/plone/Plone/stargazers) | GPLv2 | Enterprise-grade open-source CMS and content management platform built on Python and Zope. |
+| **[Alfresco Community Edition](https://github.com/Alfresco/alfresco-community-repo)** [![GitHub_Stars](https://img.shields.io/github/stars/Alfresco/alfresco-community-repo?style=social&color=white)](https://github.com/Alfresco/alfresco-community-repo/stargazers) | GNU LGPL | Full-featured open-source ECM for document management, collaboration, and search services. |
+| **[LogicalDOC](https://github.com/logicaldoc/logicaldoc)** [![GitHub_Stars](https://img.shields.io/github/stars/logicaldoc/logicaldoc?style=social&color=white)](https://github.com/logicaldoc/logicaldoc/stargazers) | LGPLv3 | Web-based document management system with full-text indexing, versioning, and multi-language support. |
 
 ---
 
